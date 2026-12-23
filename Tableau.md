@@ -31,7 +31,7 @@ Both dashboards need their own saved default view. They currently live on **Bran
 
 ## Timing
 
-- **Data entry lags real life by about 2-3 weeks**, because site supervisors submit attendance late. This is expected and accepted. A recent date with low or zero attendance often just hasn't been entered yet.
+- A recent date with low or zero attendance often just hasn't been entered or updated yet.
 - Tableau refreshes about once every 24 hours, believed to be overnight (not confirmed).
 
 ## Things Tableau does that the pipeline works around
